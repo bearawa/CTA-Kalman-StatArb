@@ -1,0 +1,39 @@
+screener:
+  corr_window: 500
+  min_abs_corr: 0.55
+  cointegration_pvalue: 0.10
+  max_pairs: 50
+
+kalman:
+  # Observation: y_t = beta_t * x_t + alpha_t + e_t
+  # State transition: random walk with process variance delta
+  delta: 1.0e-4
+  ve: 1.0e-3
+  # Initial state covariance scale
+  p0: 1.0
+
+signals:
+  z_window: 60
+  entry_z: 2.0
+  exit_z: 0.5
+  stop_z: 4.0
+  max_hold_bars: 120
+
+backtest:
+  initial_equity: 100000.0
+  risk_per_trade: 0.01
+  # Legacy abstract spread cost (legacy engine only)
+  cost_per_unit: 0.0
+  # Commission in account currency per lot per side (both legs)
+  commission_per_lot: 0.0
+  slippage_points: 0.0
+  # MT5 realistic engine
+  use_bar_spread: true
+  max_lots_per_leg: 5.0
+  top_n_risk_split: 1
+  execution: next_bar_open
+
+robustness_timeframes:
+  - M15
+  - H1
+  - H4

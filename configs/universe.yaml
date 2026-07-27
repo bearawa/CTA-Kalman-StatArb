@@ -1,0 +1,28 @@
+# Trading universe for pair screening (broker symbol names may differ)
+symbols:
+  - EURUSD
+  - GBPUSD
+  - AUDUSD
+  - NZDUSD
+  - USDJPY
+  - USDCAD
+  - USDCHF
+  - EURGBP
+  - EURJPY
+  - GBPJPY
+  - AUDJPY
+  - EURAUD
+  - EURCAD
+  - GBPAUD
+  - GBPCAD
+  - CADJPY
+  - CHFJPY
+  - XAUUSD
+  - XAGUSD
+  # Optional energy CFDs — skipped automatically if unavailable at broker
+  - USOIL
+  - XTIUSD
+
+# Primary research timeframe; robustness script also runs M15/H4
+timeframe: H1
+lookback_bars: 5000

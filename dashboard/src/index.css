@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #0d0d1a;
+  --bg-surface: #1a1a2e;
+  --bg-card: #16162a;
+  --accent-purple: #8b5cf6;
+  --accent-purple-light: #a78bfa;
+  --accent-green: #22c55e;
+  --accent-green-glow: #4ade80;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-dim: #64748b;
+  --border-default: #2d2d4a;
+  --accent-red: #ef4444;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+  }
+
+  .font-pixel {
+    font-family: "Pixelify Sans", monospace;
+  }
+
+  button,
+  select,
+  input {
+    font-family: inherit;
+  }
+}
+
+@layer utilities {
+  .shadow-glow-green {
+    box-shadow:
+      0 0 10px rgba(34, 197, 94, 0.4),
+      0 0 20px rgba(34, 197, 94, 0.15);
+  }
+  .shadow-glow-purple {
+    box-shadow:
+      0 0 10px rgba(139, 92, 246, 0.4),
+      0 0 16px rgba(139, 92, 246, 0.15);
+  }
+  .shadow-inner-glow-green {
+    box-shadow: inset 0 0 8px rgba(34, 197, 94, 0.3);
+  }
+  .shadow-inner-glow-purple {
+    box-shadow: inset 0 0 6px rgba(139, 92, 246, 0.4);
+  }
+}

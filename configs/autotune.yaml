@@ -1,0 +1,14 @@
+# Train/test automatic parameter search for Kalman pairs strategy
+train_frac: 0.70
+min_trades: 30
+# Constraint: max_drawdown must be >= this (e.g. -0.35 means DD no worse than 35%)
+max_drawdown: -0.35
+# Minimum pairs with a valid train score for a grid point to be eligible
+min_valid_pairs: 1
+
+grid:
+  entry_z: [1.5, 2.0, 2.5]
+  exit_z: [0.25, 0.5, 0.75]
+  z_window: [40, 60, 90]
+  stop_z: [3.5, 4.0, 5.0]
+  kalman_delta: [1.0e-5, 1.0e-4, 1.0e-3]

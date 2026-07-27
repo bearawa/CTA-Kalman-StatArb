@@ -1,0 +1,15 @@
+top_n: 3
+poll_seconds: 60
+timeframe: H1
+lookback_bars: 800
+ranking_path: outputs/H1/ranking.csv
+
+magic_base: 260725
+max_lots_per_leg: 5.0
+max_spread_points: 50
+deviation_points: 30
+flatten_on_exit: false
+
+# Fraction of account equity risked across all live pairs combined
+# (split evenly: each pair gets risk_per_trade / top_n of equity)
+risk_per_trade: 0.01
